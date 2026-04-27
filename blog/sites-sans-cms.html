@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Créer un site sans CMS en 2026 — MonBlog</title>
+  <meta name="description" content="Pourquoi et comment se passer de WordPress pour un site rapide, sécurisé et maîtrisé.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="../index.html" class="navbar__logo">MonBlog</a>
+      <ul class="navbar__links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../categories.html">Catégories</a></li>
+        <li><a href="../a-propos.html">À propos</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <button class="navbar__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <article class="article">
+    <div class="container container--narrow">
+
+      <header class="article__header fade-in">
+        <span class="card__category card__category--tech">Tech</span>
+        <h1 class="article__title">Créer un site sans CMS en 2026</h1>
+        <div class="article__meta">
+          <span>📅 15 avril 2026</span>
+          <span>⏱️ 6 min de lecture</span>
+          <span>✍️ Avento</span>
+        </div>
+      </header>
+
+      <div class="article__content fade-in">
+
+        <p>WordPress propulse plus de 40% du web. Mais est-ce vraiment la bonne solution pour tout le monde ? Spoiler : non. Voici pourquoi créer un site statique en HTML/CSS/JS est souvent le meilleur choix en 2026.</p>
+
+        <h2>Pourquoi se passer d'un CMS ?</h2>
+
+        <p>Les CMS comme WordPress, Wix ou Squarespace ont des avantages évidents : facilité de démarrage, écosystème de plugins, éditeur visuel. Mais ils viennent aussi avec leur lot de problèmes :</p>
+
+        <ul>
+          <li><strong>Performance</strong> — Un site WordPress charge en moyenne des dizaines de requêtes PHP et SQL. Un site statique ? Zéro.</li>
+          <li><strong>Sécurité</strong> — Plus de 90% des sites hackés sont sur WordPress. Un site HTML n'a pas de faille côté serveur.</li>
+          <li><strong>Maintenance</strong> — Mises à jour du core, des plugins, des thèmes… Un site statique ne casse jamais tout seul.</li>
+          <li><strong>Coût</strong> — Hébergement gratuit sur GitHub Pages, Netlify ou Cloudflare Pages.</li>
+        </ul>
+
+        <h2>Le secret : l'IA comme CMS</h2>
+
+        <p>L'argument classique contre les sites statiques, c'est "mais comment je modifie mon contenu facilement ?". La réponse en 2026 : avec Claude.</p>
+
+        <blockquote>
+          Au lieu d'un panneau d'administration, vous avez un assistant IA qui comprend votre site de A à Z et peut modifier n'importe quel fichier en quelques secondes.
+        </blockquote>
+
+        <p>Besoin d'ajouter un article ? Demandez à Claude. Changer les couleurs ? Claude. Ajouter une page ? Claude. Vous gardez un contrôle total sur chaque ligne de code, tout en ayant la facilité d'usage d'un CMS.</p>
+
+        <h2>La stack idéale</h2>
+
+        <p>Voici ce dont vous avez besoin :</p>
+
+        <ul>
+          <li><strong>HTML5</strong> — Pour la structure et le contenu sémantique.</li>
+          <li><strong>CSS3 + Custom Properties</strong> — Pour un design modulaire et facilement modifiable.</li>
+          <li><strong>JavaScript vanilla</strong> — Pour les interactions, animations et fonctionnalités dynamiques.</li>
+          <li><strong>Un hébergement statique</strong> — GitHub Pages, Netlify, Vercel ou Cloudflare Pages.</li>
+          <li><strong>Claude</strong> — Votre "CMS intelligent" pour gérer le contenu et le code.</li>
+        </ul>
+
+        <h2>Comment déployer</h2>
+
+        <p>Le déploiement est trivial. Poussez vos fichiers sur un dépôt GitHub, connectez-le à Netlify ou Cloudflare Pages, et c'est en ligne. Chaque modification est déployée automatiquement en quelques secondes.</p>
+
+        <h2>Conclusion</h2>
+
+        <p>Un site sans CMS n'est pas un retour en arrière — c'est un bond en avant. Vous gagnez en performance, en sécurité, en simplicité et en contrôle. Et avec l'IA comme partenaire de gestion, vous ne sacrifiez rien en facilité d'utilisation.</p>
+
+        <p>Ce blog en est la preuve vivante.</p>
+
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin-top: var(--space-lg); padding-top: var(--space-md); border-top: 1px solid rgba(0,0,0,0.08); flex-wrap: wrap; gap: var(--space-sm);">
+        <a href="tendances-web-2026.html" class="btn btn--outline">← Article précédent</a>
+        <a href="web-ouvert.html" class="btn btn--outline">Article suivant →</a>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p>© 2026 MonBlog — Fait avec passion, sans CMS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

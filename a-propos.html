@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — MonBlog</title>
+  <meta name="description" content="Découvrez qui se cache derrière MonBlog et pourquoi ce projet existe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">MonBlog</a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="categories.html">Catégories</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="navbar__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- INTRO -->
+  <section class="section" style="padding-top: 120px;">
+    <div class="container">
+      <div class="about-intro">
+        <div class="about-avatar fade-in-left">👋</div>
+        <div class="fade-in-right">
+          <span class="section__tag">À propos</span>
+          <h1 class="section__title" style="text-align: left;">Salut, moi c'est Avento.</h1>
+          <p style="color: var(--color-text-light); font-size: 1.1rem; line-height: 1.8; margin-top: var(--space-sm);">
+            Passionné de technologie, de design et de création digitale. Ce blog est mon espace pour partager des idées, des découvertes et des tutoriels avec la communauté.
+          </p>
+          <p style="color: var(--color-text-light); font-size: 1.1rem; line-height: 1.8; margin-top: var(--space-sm);">
+            Je crois fermement qu'un site web n'a pas besoin d'un CMS lourd pour être beau et performant. Ce site en est la preuve : 100% HTML, CSS et JavaScript vanilla, et géré intégralement avec Claude.
+          </p>
+          <div style="margin-top: var(--space-md);">
+            <a href="contact.html" class="btn btn--primary">Me contacter →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALEURS -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__header fade-in">
+        <span class="section__tag">Philosophie</span>
+        <h2 class="section__title">Ce qui guide ce blog</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card fade-in delay-1">
+          <div class="feature-card__icon feature-card__icon--purple">🎯</div>
+          <h3 class="feature-card__title">Simplicité</h3>
+          <p class="feature-card__text">Pas de dépendances inutiles, pas de complexité superflue. Du code propre et lisible.</p>
+        </div>
+
+        <div class="feature-card fade-in delay-2">
+          <div class="feature-card__icon feature-card__icon--teal">⚡</div>
+          <h3 class="feature-card__title">Performance</h3>
+          <p class="feature-card__text">Un site qui charge en un éclair. Zéro framework lourd, zéro requête base de données.</p>
+        </div>
+
+        <div class="feature-card fade-in delay-3">
+          <div class="feature-card__icon feature-card__icon--pink">🔒</div>
+          <h3 class="feature-card__title">Contrôle total</h3>
+          <p class="feature-card__text">Chaque ligne de code est maîtrisée. Pas de mises à jour qui cassent tout, pas de plugins douteux.</p>
+        </div>
+
+        <div class="feature-card fade-in delay-4">
+          <div class="feature-card__icon feature-card__icon--yellow">🤝</div>
+          <h3 class="feature-card__title">Partage</h3>
+          <p class="feature-card__text">Transmettre des connaissances et inspirer d'autres créateurs à prendre le contrôle de leur présence en ligne.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="section__header fade-in">
+        <span class="section__tag">Parcours</span>
+        <h2 class="section__title">Mon chemin</h2>
+      </div>
+
+      <div class="timeline fade-in">
+        <div class="timeline__item">
+          <div class="timeline__year">2026</div>
+          <div class="timeline__title">Lancement de MonBlog</div>
+          <p class="timeline__text">Création de ce blog sans CMS, entièrement géré avec Claude. Un retour aux fondamentaux du web.</p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2025</div>
+          <div class="timeline__title">Exploration de l'IA générative</div>
+          <p class="timeline__text">Plongée dans les outils IA pour la création de contenu, le code et le design.</p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2024</div>
+          <div class="timeline__title">Premiers projets web</div>
+          <p class="timeline__text">Découverte du développement web et de l'univers du design digital.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">MonBlog</div>
+          <p class="footer__desc">Un blog indépendant sur la tech, le design et la créativité. 100% fait main, 0% CMS.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigation</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="categories.html">Catégories</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Catégories</h4>
+          <ul class="footer__links">
+            <li><a href="categories.html#tech">Tech</a></li>
+            <li><a href="categories.html#design">Design</a></li>
+            <li><a href="categories.html#lifestyle">Lifestyle</a></li>
+            <li><a href="categories.html#actu">Actualités</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links">
+            <li><a href="contact.html">Formulaire</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 MonBlog — Fait avec passion, sans CMS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

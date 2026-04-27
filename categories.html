@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catégories — MonBlog</title>
+  <meta name="description" content="Parcourez les articles par catégorie : Tech, Design, Lifestyle, Actualités.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">MonBlog</a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="categories.html">Catégories</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="navbar__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="section" style="padding-top: 120px; padding-bottom: var(--space-md);">
+    <div class="container">
+      <div class="section__header fade-in">
+        <span class="section__tag">Explorer</span>
+        <h1 class="section__title">Catégories</h1>
+        <p class="section__subtitle">Trouvez les articles qui vous intéressent par thématique.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section class="section section--alt" id="tech">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: var(--space-md);">
+        <h2 style="font-size: 2rem; font-weight: 800;">💻 Tech</h2>
+        <p style="color: var(--color-text-light); margin-top: var(--space-xs);">Développement, outils, frameworks et nouvelles technologies.</p>
+      </div>
+      <div class="articles-grid">
+        <article class="card fade-in delay-1">
+          <div class="card__image-placeholder" style="background: linear-gradient(135deg, #6C5CE7, #A29BFE);">🚀</div>
+          <div class="card__body">
+            <span class="card__category card__category--tech">Tech</span>
+            <h3 class="card__title"><a href="blog/ia-et-creativite.html">L'IA au service de la créativité</a></h3>
+            <p class="card__excerpt">Comment l'intelligence artificielle transforme les processus créatifs.</p>
+            <div class="card__meta">
+              <span>25 avril 2026</span>
+              <span>5 min</span>
+            </div>
+          </div>
+        </article>
+        <article class="card fade-in delay-2">
+          <div class="card__image-placeholder" style="background: linear-gradient(135deg, #00CEC9, #55EFC4);">⚡</div>
+          <div class="card__body">
+            <span class="card__category card__category--tech">Tech</span>
+            <h3 class="card__title"><a href="blog/sites-sans-cms.html">Créer un site sans CMS en 2026</a></h3>
+            <p class="card__excerpt">Pourquoi et comment se passer de WordPress pour un site maîtrisé.</p>
+            <div class="card__meta">
+              <span>15 avril 2026</span>
+              <span>6 min</span>
+            </div>
+          </div>
+        </article>
+        <article class="card fade-in delay-3">
+          <div class="card__image-placeholder" style="background: linear-gradient(135deg, #A29BFE, #FD79A8);">🔧</div>
+          <div class="card__body">
+            <span class="card__category card__category--tech">Tech</span>
+            <h3 class="card__title"><a href="blog/outils-dev-2026.html">Les outils dev incontournables en 2026</a></h3>
+            <p class="card__excerpt">Notre sélection d'éditeurs, terminaux et extensions pour les devs.</p>
+            <div class="card__meta">
+              <span>1 avril 2026</span>
+              <span>5 min</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN -->
+  <section class="section" id="design">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: var(--space-md);">
+        <h2 style="font-size: 2rem; font-weight: 800;">🎨 Design</h2>
+        <p style="color: var(--color-text-light); margin-top: var(--space-xs);">UI/UX, tendances visuelles, typographie et inspiration.</p>
+      </div>
+      <div class="articles-grid">
+        <article class="card fade-in delay-1">
+          <div class="card__image-placeholder" style="background: linear-gradient(135deg, #FD79A8, #FDCB6E);">🎨</div>
+          <div class="card__body">
+            <span class="card__category card__category--design">Design</span>
+            <h3 class="card__title"><a href="blog/tendances-web-2026.html">Tendances web design 2026</a></h3>
+            <p class="card__excerpt">Du néomorphisme au design génératif, les tendances de l'année.</p>
+            <div class="card__meta">
+              <span>20 avril 2026</span>
+              <span>4 min</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFESTYLE -->
+  <section class="section section--alt" id="lifestyle">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: var(--space-md);">
+        <h2 style="font-size: 2rem; font-weight: 800;">🌿 Lifestyle</h2>
+        <p style="color: var(--color-text-light); margin-top: var(--space-xs);">Productivité, bien-être numérique et organisation.</p>
+      </div>
+      <div class="articles-grid">
+        <article class="card fade-in delay-1">
+          <div class="card__image-placeholder" style="background: linear-gradient(135deg, #55EFC4, #00CEC9);">🌿</div>
+          <div class="card__body">
+            <span class="card__category card__category--lifestyle">Lifestyle</span>
+            <h3 class="card__title"><a href="blog/productivite-minimaliste.html">Productivité minimaliste</a></h3>
+            <p class="card__excerpt">Faire plus avec moins : le minimalisme appliqué au workflow quotidien.</p>
+            <div class="card__meta">
+              <span>5 avril 2026</span>
+              <span>4 min</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTUALITÉS -->
+  <section class="section" id="actu">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: var(--space-md);">
+        <h2 style="font-size: 2rem; font-weight: 800;">📰 Actualités</h2>
+        <p style="color: var(--color-text-light); margin-top: var(--space-xs);">Les dernières nouvelles du monde digital et de l'innovation.</p>
+      </div>
+      <div class="articles-grid">
+        <article class="card fade-in delay-1">
+          <div class="card__image-placeholder" style="background: linear-gradient(135deg, #FDCB6E, #E17055);">📰</div>
+          <div class="card__body">
+            <span class="card__category card__category--actu">Actualités</span>
+            <h3 class="card__title"><a href="blog/web-ouvert.html">Le web ouvert est-il en danger ?</a></h3>
+            <p class="card__excerpt">Entre plateformes fermées et jardins clos, les enjeux de l'internet libre.</p>
+            <div class="card__meta">
+              <span>10 avril 2026</span>
+              <span>7 min</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">MonBlog</div>
+          <p class="footer__desc">Un blog indépendant sur la tech, le design et la créativité. 100% fait main, 0% CMS.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigation</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="categories.html">Catégories</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Catégories</h4>
+          <ul class="footer__links">
+            <li><a href="categories.html#tech">Tech</a></li>
+            <li><a href="categories.html#design">Design</a></li>
+            <li><a href="categories.html#lifestyle">Lifestyle</a></li>
+            <li><a href="categories.html#actu">Actualités</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links">
+            <li><a href="contact.html">Formulaire</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 MonBlog — Fait avec passion, sans CMS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

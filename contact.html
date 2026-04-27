@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — MonBlog</title>
+  <meta name="description" content="Envoyez-moi un message, je serai ravi d'échanger avec vous.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .form-group {
+      margin-bottom: var(--space-md);
+    }
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: var(--space-xs);
+      font-size: 0.95rem;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      border: 2px solid rgba(108, 92, 231, 0.15);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-main);
+      font-size: 0.95rem;
+      transition: border-color var(--transition-fast);
+      outline: none;
+      background: var(--color-bg);
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--color-primary);
+    }
+    .form-group textarea {
+      min-height: 160px;
+      resize: vertical;
+    }
+    .contact-info-card {
+      padding: var(--space-md);
+      border-radius: var(--radius-md);
+      background: var(--color-bg-alt);
+      margin-bottom: var(--space-sm);
+    }
+    .contact-info-card__icon {
+      font-size: 1.5rem;
+      margin-bottom: var(--space-xs);
+    }
+    .contact-info-card__title {
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+    .contact-info-card__text {
+      color: var(--color-text-light);
+      font-size: 0.95rem;
+    }
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: var(--space-lg);
+    }
+    .form-success.show {
+      display: block;
+    }
+    .form-success__icon {
+      font-size: 4rem;
+      margin-bottom: var(--space-sm);
+    }
+    @media (max-width: 768px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">MonBlog</a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="categories.html">Catégories</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="navbar__burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CONTENU -->
+  <section class="section" style="padding-top: 120px;">
+    <div class="container">
+      <div class="section__header fade-in">
+        <span class="section__tag">Contact</span>
+        <h1 class="section__title">Parlons ensemble</h1>
+        <p class="section__subtitle">Une question, une idée, une collaboration ? N'hésitez pas à me contacter.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- FORMULAIRE -->
+        <div class="fade-in-left">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Nom</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <select id="subject" name="subject">
+                <option value="general">Question générale</option>
+                <option value="collab">Collaboration</option>
+                <option value="bug">Signaler un bug</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Votre message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width: 100%; justify-content: center;">
+              Envoyer le message →
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div class="form-success__icon">✅</div>
+            <h3 style="font-size: 1.5rem; margin-bottom: var(--space-xs);">Message envoyé !</h3>
+            <p style="color: var(--color-text-light);">Merci pour votre message. Je vous répondrai dès que possible.</p>
+          </div>
+        </div>
+
+        <!-- INFOS -->
+        <div class="fade-in-right">
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">📧</div>
+            <div class="contact-info-card__title">Email</div>
+            <p class="contact-info-card__text">hello@monblog.fr</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">💬</div>
+            <div class="contact-info-card__title">Réseaux sociaux</div>
+            <p class="contact-info-card__text">Retrouvez-moi sur Twitter et GitHub pour échanger en temps réel.</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">⏱️</div>
+            <div class="contact-info-card__title">Délai de réponse</div>
+            <p class="contact-info-card__text">Je réponds généralement sous 24 à 48 heures.</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon">🤝</div>
+            <div class="contact-info-card__title">Collaborations</div>
+            <p class="contact-info-card__text">Ouvert aux articles invités, projets communs et échanges de liens.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">MonBlog</div>
+          <p class="footer__desc">Un blog indépendant sur la tech, le design et la créativité. 100% fait main, 0% CMS.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigation</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="categories.html">Catégories</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Catégories</h4>
+          <ul class="footer__links">
+            <li><a href="categories.html#tech">Tech</a></li>
+            <li><a href="categories.html#design">Design</a></li>
+            <li><a href="categories.html#lifestyle">Lifestyle</a></li>
+            <li><a href="categories.html#actu">Actualités</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links">
+            <li><a href="contact.html">Formulaire</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 MonBlog — Fait avec passion, sans CMS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Formulaire de contact (démo)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.style.display = 'none';
+      document.getElementById('formSuccess').classList.add('show');
+    });
+  </script>
+</body>
+</html>
