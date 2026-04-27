@@ -50,6 +50,74 @@
     </div>
   </section>
 
+  <!-- WELLNESS CHECK (formulaire dynamique) -->
+  <section class="section" id="wellness">
+    <div class="container container--narrow">
+      <div class="wellness fade-in">
+        <div class="wellness__progress">
+          <div class="wellness__progress-bar" data-progress-bar></div>
+        </div>
+
+        <form class="wellness__form" data-wellness-form novalidate>
+
+          <!-- ÉTAPE 1 : état général -->
+          <div class="wellness__step is-active" data-step="1">
+            <span class="wellness__tag">👋 Petite pause</span>
+            <h2 class="wellness__title">Comment te sens-tu aujourd'hui&nbsp;?</h2>
+            <p class="wellness__text">Prends une seconde pour faire le point. Choisis la réponse qui te correspond le mieux.</p>
+
+            <div class="wellness__options" role="radiogroup" aria-label="Comment te sens-tu aujourd'hui">
+              <button type="button" class="wellness__option" data-mood="great">
+                <span class="wellness__option-emoji">😄</span>
+                <span class="wellness__option-label">Très bien</span>
+              </button>
+              <button type="button" class="wellness__option" data-mood="good">
+                <span class="wellness__option-emoji">🙂</span>
+                <span class="wellness__option-label">Bien</span>
+              </button>
+              <button type="button" class="wellness__option" data-mood="okay">
+                <span class="wellness__option-emoji">😐</span>
+                <span class="wellness__option-label">Moyen</span>
+              </button>
+              <button type="button" class="wellness__option" data-mood="bad">
+                <span class="wellness__option-emoji">😔</span>
+                <span class="wellness__option-label">Pas top</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- ÉTAPE 2 : question de suivi (contenu injecté dynamiquement) -->
+          <div class="wellness__step" data-step="2">
+            <span class="wellness__tag" data-followup-tag>✨ Encore une question</span>
+            <h2 class="wellness__title" data-followup-title>...</h2>
+            <p class="wellness__text" data-followup-text>...</p>
+
+            <textarea
+              class="wellness__textarea"
+              data-followup-input
+              rows="4"
+              placeholder="Écris ta réponse ici (optionnel)..."
+              maxlength="500"></textarea>
+
+            <div class="wellness__actions">
+              <button type="button" class="btn btn--outline" data-action="back">← Retour</button>
+              <button type="submit" class="btn btn--primary">Envoyer →</button>
+            </div>
+          </div>
+
+          <!-- ÉTAPE 3 : message final -->
+          <div class="wellness__step" data-step="3">
+            <div class="wellness__final" data-final-emoji>🌟</div>
+            <h2 class="wellness__title" data-final-title>Merci d'avoir partagé&nbsp;!</h2>
+            <p class="wellness__text" data-final-text>...</p>
+            <button type="button" class="btn btn--outline" data-action="restart">Recommencer</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
   <!-- ARTICLES RÉCENTS -->
   <section class="section section--alt" id="recent">
     <div class="container">
